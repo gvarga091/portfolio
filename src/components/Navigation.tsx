@@ -20,9 +20,9 @@ export function Navigation({ activeSection }: NavigationProps) {
   };
 
   const navItems = [
+    { id: 'about', label: t.nav.about },
     { id: 'projects', label: t.nav.projects },
     { id: 'skills', label: t.nav.skills },
-    { id: 'about', label: t.nav.about },
     { id: 'contact', label: t.nav.contact },
   ];
 

@@ -38,6 +38,7 @@ export function About() {
           </div>
           
           <div className="grid lg:grid-cols-2 gap-16 items-start">
+            {/* Left Column - Text Content */}
             <div className="space-y-6">
               <p className="text-gray-300 text-lg leading-relaxed">
                 {t.about.description1}
@@ -64,7 +65,33 @@ export function About() {
               </div>
             </div>
 
+            {/* Right Column - Profile Photo + Highlights */}
             <div className="space-y-6">
+              {/* Profile Photo */}
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+                className="relative mb-8 flex justify-center"
+              >
+                <div className="w-48 h-48 rounded-full overflow-hidden border-4 border-gradient-to-br from-blue-500 to-orange-500 shadow-2xl ring-4 ring-blue-500/20">
+                  <img
+                    src="/profile-photo.jpg"
+                    alt="Gergő Varga"
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      // Placeholder ha nincs még kép
+                      e.currentTarget.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="192" height="192"%3E%3Ccircle cx="96" cy="96" r="96" fill="%231a1a2e"/%3E%3Ctext x="50%25" y="50%25" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="64" fill="%23ffffff"%3EG%3C/text%3E%3C/svg%3E';
+                    }}
+                  />
+                </div>
+                {/* Decorative blur elements */}
+                <div className="absolute -bottom-4 -right-4 w-20 h-20 bg-gradient-to-br from-blue-600 to-orange-500 rounded-full blur-2xl opacity-40" />
+                <div className="absolute -top-4 -left-4 w-16 h-16 bg-gradient-to-br from-orange-500 to-blue-600 rounded-full blur-xl opacity-40" />
+              </motion.div>
+
+              {/* Highlights */}
               {highlights.map((item, index) => (
                 <motion.div
                   key={index}

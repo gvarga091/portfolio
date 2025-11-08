@@ -3,9 +3,9 @@ import { Briefcase, Code, Wrench, Users } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export function Skills() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   
-  const skillCategories = [
+  const skillCategories_en = [
     {
       icon: <Briefcase size={24} />,
       title: t.skills.categories.process,
@@ -27,6 +27,31 @@ export function Skills() {
       skills: ['Problem-solving', 'Adaptability', 'Clear Communication', 'Systems Thinking']
     }
   ];
+
+  const skillCategories_hu = [
+    {
+      icon: <Briefcase size={24} />,
+      title: t.skills.categories.process,
+      skills: ['Koordináció', 'Tervezés', 'Dokumentáció', 'Optimalizálás', 'Problémaelemzés']
+    },
+    {
+      icon: <Code size={24} />,
+      title: t.skills.categories.development,
+      skills: ['Django', 'Python', 'PostgreSQL', 'HTML/CSS', 'JavaScript', 'Docker']
+    },
+    {
+      icon: <Wrench size={24} />,
+      title: t.skills.categories.tools,
+      skills: ['VSCode', 'Cursor', 'Git', 'Ubuntu Server', 'ORS', 'PWA fejlesztés']
+    },
+    {
+      icon: <Users size={24} />,
+      title: t.skills.categories.soft,
+      skills: ['Problémamegoldás', 'Alkalmazkodás', 'Világos kommunikáció', 'Rendszerszemlélet']
+    }
+  ];
+
+  const skillCategories = language === 'en' ? skillCategories_en : skillCategories_hu;
 
   return (
     <section id="skills" className="py-24 bg-black">

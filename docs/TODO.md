@@ -1,123 +1,38 @@
 # Portfolio Website - TODO List
 
-## 📅 Utolsó frissítés: 2025-11-07
+## 📅 Utolsó frissítés: 2025-11-08 11:30
 
 ---
 
 ## 🔴 **KRITIKUS - Azonnal szükséges**
 
-### 1. Kapcsolati adatok frissítése
+### ~~1. Kapcsolati adatok frissítése~~ ✅ KÉSZ
 **Fájl:** `src/components/Contact.tsx`
 
-**Mit kell csinálni:**
-```tsx
-// 16-28. sor körül cseréld le:
-const contactLinks = [
-  {
-    icon: <Mail size={20} />,
-    label: 'Email',
-    href: 'mailto:your.email@example.com',  // ← CSERÉLD
-    text: 'your.email@example.com'          // ← CSERÉLD
-  },
-  {
-    icon: <Linkedin size={20} />,
-    label: 'LinkedIn',
-    href: 'https://linkedin.com/in/yourprofile',  // ← CSERÉLD
-    text: 'Connect on LinkedIn'
-  },
-  {
-    icon: <Github size={20} />,
-    label: 'GitHub',
-    href: 'https://github.com/yourprofile',  // ← CSERÉLD
-    text: 'View on GitHub'
-  }
-];
-```
+- [x] Email cím beírva
+- [x] LinkedIn profil URL
+- [x] GitHub profil URL
 
-**Valódi adatokra:**
-- [ ] Email cím beírása
-- [ ] LinkedIn profil URL
-- [ ] GitHub profil URL
-
-**Idő:** ~5 perc
+**Befejezve:** 2025-11-07
 
 ---
 
-### 2. Contact Form Backend Setup
+### ~~2. Contact Form Backend Setup~~ ✅ KÉSZ
 **Fájl:** `src/components/Contact.tsx`
 
-**Jelenlegi probléma:**  
-A form submit csak egy toast üzenetet dob, nem küld sehova emailt.
+**Megoldás: Formspree használata**
 
-**Megoldási opciók:**
+- [x] Formspree regisztráció
+- [x] Form létrehozása és ID másolása
+- [x] Kód frissítése
+- [x] Teszt email küldése
+- [x] Email megérkezett
 
-#### **Opció A: Formspree (Ajánlott - legegyszerűbb)**
-1. Regisztráció: https://formspree.io/
-2. Új form létrehozása → kapsz egy endpoint URL-t
-3. Kód módosítás:
-
-```tsx
-const handleSubmit = async (e: React.FormEvent) => {
-  e.preventDefault();
-  
-  try {
-    const response = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify(formData)
-    });
-    
-    if (response.ok) {
-      toast.success('Message sent! I\'ll get back to you soon.');
-      setFormData({ name: '', email: '', message: '' });
-    } else {
-      toast.error('Something went wrong. Please try again.');
-    }
-  } catch (error) {
-    toast.error('Failed to send message. Please email me directly.');
-  }
-};
-```
-
-**Lépések:**
-- [ ] Formspree regisztráció
-- [ ] Form létrehozása és ID másolása
-- [ ] Kód frissítése a fenti snippet-tel
-- [ ] Teszt email küldése
-
-**Idő:** ~15 perc
-
-#### **Opció B: EmailJS**
-1. Regisztráció: https://www.emailjs.com/
-2. Email service hozzáadása (Gmail/Outlook)
-3. Template készítése
-4. NPM package telepítése: `npm install @emailjs/browser`
-5. Implementáció - részletek a `docs/EMAIL_SETUP.md` fájlban
-
-**Idő:** ~30 perc
+**Befejezve:** 2025-11-07
 
 ---
 
-## 🟠 **FONTOS - 1-2 héten belül**
-
-### 3. Magyar nyelv támogatás
-**Cél:** Kétnyelvű oldal (magyar/angol váltással)
-
-**Fájlok létrehozása:**
-- [ ] `src/i18n/translations.ts` - fordítások
-- [ ] `src/i18n/LanguageContext.tsx` - nyelv state management
-- [ ] `src/components/LanguageToggle.tsx` - váltó gomb
-
-**Lépések részletesen:**  
-Lásd: `docs/I18N_SETUP.md`
-
-**Idő:** ~1-2 óra
-
----
-
-### 4. SEO Optimalizáció
+### 3. SEO Optimalizáció
 **Fájl:** `index.html` + új meta fájlok
 
 **Mit kell hozzáadni:**
@@ -157,9 +72,63 @@ Lásd: `docs/I18N_SETUP.md`
 
 **Idő:** ~30 perc
 
+**Következő lépés:** Lásd `docs/04-seo-meta.md`
+
 ---
 
-### 5. Projekt képek lecserélése
+### 4. First Deploy
+**Platform:** Vercel (ajánlott)
+
+**Vercel deployment lépések:**
+1. GitHub-ra push-old a projektet
+2. Vercel regisztráció (GitHub accounttal)
+3. Import project → válaszd ki a repo-t
+4. Build settings automatikusan felismerve
+5. Deploy → kapsz egy URL-t (pl. yourname.vercel.app)
+
+**Feladatok:**
+- [ ] GitHub repo létrehozása (ha még nincs)
+- [ ] Vercel account
+- [ ] Projekt deploy
+- [ ] Production URL tesztelve
+
+**Idő:** ~30 perc
+
+**Részletek:** Lásd `docs/06-deployment.md`
+
+---
+
+## 🟠 **FONTOS - 1-2 héten belül**
+
+### ~~5. Magyar nyelv támogatás~~ ✅ KÉSZ
+**Cél:** Kétnyelvű oldal (magyar/angol váltással)
+
+**Implementált fájlok:**
+- [x] `src/i18n/translations.ts` - fordítások
+- [x] `src/i18n/LanguageContext.tsx` - nyelv state management
+- [x] `src/components/LanguageToggle.tsx` - váltó gomb
+- [x] `src/App.tsx` - Provider wrapper
+- [x] `src/components/Navigation.tsx` - i18n
+- [x] `src/components/Hero.tsx` - i18n
+- [x] `src/components/About.tsx` - i18n
+- [x] `src/components/Projects.tsx` - i18n
+- [x] `src/components/Skills.tsx` - i18n
+- [x] `src/components/Contact.tsx` - i18n
+
+**Működő funkciók:**
+- ✅ EN ↔ HU váltás Globe gombbal
+- ✅ LocalStorage mentés
+- ✅ HTML lang attribútum automatikus frissítés
+- ✅ Mobil menü támogatás
+- ✅ Toast üzenetek fordítva
+
+**Befejezve:** 2025-11-08
+
+**Részletek:** Lásd `docs/I18N_SETUP.md`
+
+---
+
+### 6. Projekt képek lecserélése
 **Jelenlegi probléma:**  
 Unsplash placeholder képek vannak, nem a saját projektekről.
 
@@ -192,41 +161,19 @@ public/
 - [ ] Mappák létrehozása és képek másolása
 - [ ] `Projects.tsx` frissítése (image property módosítása)
 
-**Példa kód:**
-```tsx
-// Projects.tsx-ben:
-const projects = [
-  {
-    title: 'Service Management System',
-    // ...
-    image: '/projects/service-management.jpg'  // Unsplash URL helyett
-  },
-  // ...
-];
-```
-
 **Idő:** ~1 óra (+ képek előkészítése)
+
+**Részletek:** Lásd `docs/05-project-images.md`
 
 ---
 
-### 6. Analytics & Monitoring
+### 7. Analytics & Monitoring
 **Cél:** Látogatói statisztikák követése
 
 **Opció A: Google Analytics 4**
 1. Google Analytics account létrehozása
 2. Tracking ID másolása
-3. Script hozzáadása az `index.html`-hez:
-
-```html
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
-</script>
-```
+3. Script hozzáadása az `index.html`-hez
 
 **Opció B: Plausible Analytics (Privát, GDPR-barát)**
 - Egyszerűbb, privacy-focused
@@ -243,9 +190,21 @@ const projects = [
 
 ---
 
+### 8. README.md frissítése
+**Tartalmaznia kell:**
+- Projekt leírás
+- Tech stack
+- Installation instructions
+- Development commands
+- Deployment guide
+
+**Idő:** ~20 perc
+
+---
+
 ## 🟡 **OPCIONÁLIS - Fejlesztések**
 
-### 7. Dark/Light mode toggle
+### 9. Dark/Light mode toggle
 **Komponens:** `src/components/ThemeToggle.tsx`
 
 **Package:** `next-themes` már telepítve van!
@@ -255,13 +214,11 @@ const projects = [
 - [ ] Toggle gomb a Navigation-ben
 - [ ] Tailwind config frissítése dark mode-hoz
 
-**Részletek:** `docs/THEME_TOGGLE.md`
-
 **Idő:** ~45 perc
 
 ---
 
-### 8. Blog szekció
+### 10. Blog szekció
 **Cél:** Technikai cikkek írása (opcionális, de SEO szempontból jó)
 
 **Megoldás:**
@@ -272,7 +229,7 @@ const projects = [
 
 ---
 
-### 9. Project detail oldalak
+### 11. Project detail oldalak
 **Cél:** Minden projekthez külön detailed page modal/route-tal
 
 **Megoldás opciók:**
@@ -283,7 +240,7 @@ const projects = [
 
 ---
 
-### 10. Performance optimalizáció
+### 12. Performance optimalizáció
 
 **Feladatok:**
 - [ ] Lazy loading komponensekhez
@@ -307,51 +264,22 @@ const Projects = lazy(() => import('./components/Projects'));
 
 ---
 
-## 🚀 **DEPLOYMENT**
+### 13. Custom Domain
+**Platform:** Namecheap, Cloudflare, vagy Google Domains
 
-### 11. Hosting & Domain setup
-**Ajánlott platformok:**
-- **Vercel** (ajánlott Vite projekthez) - ingyenes
-- **Netlify** - ingyenes
-- **GitHub Pages** - ingyenes
+**Lépések:**
+- [ ] Domain vásárlás
+- [ ] DNS beállítások Vercel szerint
+- [ ] Domain csatlakoztatás
+- [ ] SSL ellenőrzés
 
-**Vercel deployment lépések:**
-1. GitHub-ra push-old a projektet
-2. Vercel regisztráció (GitHub accounttal)
-3. Import project → válaszd ki a repo-t
-4. Build settings automatikusan felismerve
-5. Deploy → kapsz egy URL-t (pl. yourname.vercel.app)
-
-**Custom domain csatlakoztatás:**
-- Domain vásárlás (pl. namecheap.com, cloudflare.com)
-- DNS beállítások Vercel szerint
-- SSL automatikusan generálva
-
-**Feladatok:**
-- [ ] GitHub repo létrehozása (ha még nincs)
-- [ ] Vercel account
-- [ ] Projekt deploy
-- [ ] (Opcionális) Domain vásárlás és csatlakoztatás
-
-**Idő:** ~30 perc (domain nélkül)
+**Idő:** ~30 perc (+ domain propagation idő)
 
 ---
 
 ## 📝 **EGYÉB FEJLESZTÉSEK**
 
-### 12. README.md frissítése
-**Tartalmaznia kell:**
-- Projekt leírás
-- Tech stack
-- Installation instructions
-- Development commands
-- Deployment guide
-
-**Idő:** ~20 perc
-
----
-
-### 13. Environment változók
+### 14. Environment változók
 **Fájl:** `.env` létrehozása
 
 ```env
@@ -371,7 +299,7 @@ VITE_SITE_URL=https://yourdomain.com
 
 ---
 
-### 14. Accessibility (A11y) javítások
+### 15. Accessibility (A11y) javítások
 **Ellenőrizendő:**
 - [ ] Keyboard navigation működik
 - [ ] Screen reader friendly
@@ -385,27 +313,11 @@ VITE_SITE_URL=https://yourdomain.com
 
 ---
 
-### 15. Loading states & Error handling
+### 16. Loading states & Error handling
 **Komponensek ahol fontos:**
 - Contact form
 - Image loading
 - Section transitions
-
-**Példa:**
-```tsx
-const [isLoading, setIsLoading] = useState(false);
-const [error, setError] = useState<string | null>(null);
-
-// Form submit-ban
-setIsLoading(true);
-try {
-  // submit logic
-} catch (err) {
-  setError('Something went wrong');
-} finally {
-  setIsLoading(false);
-}
-```
 
 **Idő:** ~30 perc
 
@@ -416,57 +328,58 @@ try {
 ```
 ┌─────────────────────────────────────┐
 │ URGENT & IMPORTANT                  │
-│ ├─ 1. Contact data                  │
-│ ├─ 2. Form backend                  │
-│ └─ 4. SEO meta tags                 │
+│ ├─ 3. SEO meta tags                 │
+│ └─ 4. First Deploy                  │
 ├─────────────────────────────────────┤
 │ NOT URGENT BUT IMPORTANT            │
-│ ├─ 3. i18n (magyar nyelv)           │
-│ ├─ 5. Project images                │
-│ ├─ 6. Analytics                     │
-│ └─ 11. Deployment                   │
+│ ├─ 6. Project images                │
+│ ├─ 7. Analytics                     │
+│ ├─ 8. README update                 │
+│ └─ 13. Custom domain                │
 ├─────────────────────────────────────┤
 │ URGENT BUT NOT IMPORTANT            │
-│ ├─ 12. README update                │
-│ └─ 13. Environment variables        │
+│ └─ 14. Environment variables        │
 ├─────────────────────────────────────┤
 │ NOT URGENT & NOT IMPORTANT          │
-│ ├─ 7. Dark mode                     │
-│ ├─ 8. Blog section                  │
-│ ├─ 9. Project details               │
-│ ├─ 10. Performance opt.             │
-│ ├─ 14. A11y improvements            │
-│ └─ 15. Loading states               │
+│ ├─ 9. Dark mode                     │
+│ ├─ 10. Blog section                 │
+│ ├─ 11. Project details              │
+│ ├─ 12. Performance opt.             │
+│ ├─ 15. A11y improvements            │
+│ └─ 16. Loading states               │
 └─────────────────────────────────────┘
 ```
 
 ---
 
-## ✅ **QUICK WIN CHECKLIST (1-2 óra alatt kész lehet)**
+## ✅ **QUICK WIN CHECKLIST (Még ~1 óra alatt kész lehet)**
 
 ```markdown
-- [ ] Contact adatok frissítése (5 perc)
-- [ ] Formspree setup (15 perc)
+- [x] Contact adatok frissítése ✅
+- [x] Formspree setup ✅
+- [x] i18n implementálás ✅
 - [ ] SEO meta tagek (20 perc)
 - [ ] Favicon generálás (10 perc)
 - [ ] README frissítés (15 perc)
 - [ ] GitHub repo + Vercel deploy (30 perc)
 ```
 
-**Összesen:** ~1.5 óra → **Működő, deployolt portfolio!**
+**Haladás:** 3/7 kész (~43%)  
+**Maradt:** ~1.25 óra → **Működő, deployolt portfolio!**
 
 ---
 
 ## 🎯 **KÖVETKEZŐ LÉPÉSEK**
 
-1. **MA (2025-11-07):**
-   - Quick Win checklist teljesítése
-   - Deploy test URL-en
+1. **MA (2025-11-08):**
+   - SEO meta tagek implementálás
+   - Favicon generálás
+   - Deploy to Vercel
 
 2. **Ezen a héten:**
-   - Magyar nyelv implementálás
    - Projekt képek cseréje
    - Analytics beállítás
+   - README frissítés
 
 3. **Jövő hét:**
    - Custom domain (ha kell)
@@ -477,7 +390,7 @@ try {
 
 ## 📚 **HASZNOS LINKEK**
 
-- **Formspree:** https://formspree.io/
+- **Formspree:** https://formspree.io/ ✅
 - **Vercel:** https://vercel.com/
 - **Favicon Generator:** https://realfavicongenerator.net/
 - **Image Optimizer:** https://tinypng.com/
@@ -487,5 +400,19 @@ try {
 
 ---
 
-**Utolsó frissítés:** 2025-11-07  
+## 📈 **PROGRESS TRACKING**
+
+**Befejezett feladatok:**
+- ✅ Contact adatok frissítése (2025-11-07)
+- ✅ Form backend setup (Formspree) (2025-11-07)
+- ✅ i18n Magyar nyelv támogatás (2025-11-08)
+
+**Aktív feladat:**
+- 🔄 SEO optimalizáció (következő)
+
+**Teljes progress:** 3/16 kész (~19%)
+
+---
+
+**Utolsó frissítés:** 2025-11-08 11:30  
 **Készítette:** Claude + Gery

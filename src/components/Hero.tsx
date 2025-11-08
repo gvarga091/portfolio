@@ -89,31 +89,35 @@ export function Hero() {
                     <span className="text-orange-400">'Gergő'</span>,
                   </div>
                   <div className="pl-6 text-gray-300">
-                    <span className="text-blue-300">role</span>:{' '}
-                    <span className="text-orange-400">'Project Coordinator & Developer'</span>,
+                    <span className="text-blue-300">{language === 'en' ? 'role' : 'szerep'}</span>:{' '}
+                    <span className="text-orange-400">
+                      {language === 'en' ? "'Project Coordinator & Developer'" : "'Projektkoordinátor és fejlesztő'"}
+                    </span>,
                   </div>
                   <div className="pl-6 text-gray-300">
-                    <span className="text-blue-300">location</span>:{' '}
+                    <span className="text-blue-300">{language === 'en' ? 'location' : 'helyszín'}</span>:{' '}
                     <span className="text-orange-400">
                       {language === 'en' ? "'Hungary 🇭🇺'" : "'Magyarország, Eger 🇭🇺'"}
                     </span>,
                   </div>
                   <div className="pl-6 text-gray-300">
-                    <span className="text-blue-300">skills</span>: [
+                    <span className="text-blue-3 00">{language === 'en' ? 'skills' : 'készségek'}</span>: [
                   </div>
                   <div className="pl-12 text-orange-400">
                     'Django', 'Python', 'PostgreSQL',
                   </div>
                   <div className="pl-12 text-orange-400">
-                    'System Design', 'Optimization',
+                    {language === 'en' ? "'System Design', 'Optimization'," : "'Rendszertervezés', 'Optimalizálás',"}
                   </div>
                   <div className="pl-12 text-orange-400">
-                    'Automation', 'Problem Solving'
+                    {language === 'en' ? "'Automation', 'Problem Solving'" : "'Automatizálás', 'Problémamegoldás'"}
                   </div>
                   <div className="pl-6 text-gray-300">],</div>
                   <div className="pl-6 text-gray-300">
-                    <span className="text-blue-300">currentProject</span>:{' '}
-                    <span className="text-orange-400">'G.A.B.O.R. AI Assistant'</span>
+                    <span className="text-blue-300">{language === 'en' ? 'currentProject' : 'jelenlegiProjekt'}</span>:{' '}
+                    <span className="text-orange-400">
+                      {language === 'en' ? "'TimeFlow & Service Management'" : "'TimeFlow és Szerviz Menedzsment'"}
+                    </span>
                   </div>
                   <div className="text-gray-500">{'};'}</div>
                   <div className="h-4" />

@@ -10,20 +10,20 @@ Pipáld ki ahogy haladunk! ✅
 ```
 Fájl: src/components/Contact.tsx (16-28. sor)
 ```
-- [ ] Email cím beírva
-- [ ] LinkedIn URL beírva
-- [ ] GitHub URL beírva
-- [ ] Teszt: linkek működnek
+- [x] Email cím beírva
+- [x] LinkedIn URL beírva
+- [x] GitHub URL beírva
+- [x] Teszt: linkek működnek
 
 ### Form Backend
 ```
 Lásd: docs/EMAIL_SETUP.md
 ```
-- [ ] Formspree account létrehozva
-- [ ] Form ID másolva
-- [ ] Kód frissítve Contact.tsx-ben
-- [ ] Teszt email elküldve
-- [ ] Email megérkezett
+- [x] Formspree account létrehozva
+- [x] Form ID másolva
+- [x] Kód frissítve Contact.tsx-ben
+- [x] Teszt email elküldve
+- [x] Email megérkezett
 
 ### SEO Meta Tagek
 ```
@@ -61,19 +61,19 @@ Lásd: docs/DEPLOYMENT.md
 ```
 Lásd: docs/I18N_SETUP.md
 ```
-- [ ] src/i18n/ mappa létrehozva
-- [ ] translations.ts létrehozva
-- [ ] LanguageContext.tsx létrehozva
-- [ ] LanguageToggle.tsx létrehozva
-- [ ] App.tsx frissítve (Provider)
-- [ ] Navigation.tsx frissítve
-- [ ] Hero.tsx frissítve
-- [ ] About.tsx frissítve
-- [ ] Projects.tsx frissítve
-- [ ] Skills.tsx frissítve
-- [ ] Contact.tsx frissítve
-- [ ] Teszt: váltás működik
-- [ ] Teszt: localStorage működik
+- [x] src/i18n/ mappa létrehozva
+- [x] translations.ts létrehozva
+- [x] LanguageContext.tsx létrehozva
+- [x] LanguageToggle.tsx létrehozva
+- [x] App.tsx frissítve (Provider)
+- [x] Navigation.tsx frissítve
+- [x] Hero.tsx frissítve
+- [x] About.tsx frissítve
+- [x] Projects.tsx frissítve
+- [x] Skills.tsx frissítve
+- [x] Contact.tsx frissítve
+- [x] Teszt: váltás működik
+- [x] Teszt: localStorage működik
 
 ### Projekt Képek
 ```
@@ -233,32 +233,35 @@ Ha valami nem megy:
 **Összesítés:**
 
 ```
-Kritikus:        [ ] 0/5 kész
-Fontos:          [ ] 0/4 kész  
+Kritikus:        [x] 2/5 kész (Contact adatok ✅, Form backend ✅)
+Fontos:          [x] 1/4 kész (i18n Magyar nyelv ✅)
 Opcionális:      [ ] 0/5 kész
 Post-Launch:     [ ] 0/3 kész
 
-Teljes:          [ ] 0/17 kész (0%)
+Teljes:          [x] 3/17 kész (~18%)
 ```
 
-**Frissítsd ezt ahogy haladunk!**
+**Frissítve: 2025-11-08 11:30**
 
 ---
 
 ## 🎯 Milestone-ok
 
 - [ ] **MVP (Minimum Viable Product):** Kritikus feladatok kész → DEPLOYED ✅
+- [x] **Contact & Form Backend:** Működő kapcsolatfelvétel ✅
+- [x] **i18n Support:** Kétnyelvű (HU/EN) oldal ✅
 - [ ] **V1.0:** Fontos feladatok kész → Kétnyelvű, optimalizált
 - [ ] **V1.5:** Opcionális feladatok részben kész → Extra features
 - [ ] **V2.0:** Blog + Project details → Teljes portfolio platform
 
-**Jelenlegi célpont:** MVP (Kritikus feladatok)  
-**Becsült idő:** 1-2 óra  
-**Jutalom:** Működő portfolio URL! 🎉
+**Jelenlegi célpont:** MVP (SEO + Favicon + Deploy)  
+**Becsült idő maradt:** ~1 óra  
+**Következő lépés:** 04-seo-meta.md implementálása
 
 ---
 
 **Start dátum:** 2025-11-07  
+**i18n kész:** 2025-11-08 ✅  
 **Target MVP:** 2025-11-08  
 **Target V1.0:** 2025-11-15
 

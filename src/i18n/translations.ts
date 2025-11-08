@@ -135,7 +135,7 @@ export const translations: Record<Language, Translations> = {
       description2: "My work spans web development, backend systems (Django), and practical automation. I'm passionate about creating usable, intelligent systems that solve real problems — whether that's building a service management platform, optimizing delivery routes, or designing modular AI frameworks.",
       currentFocus: {
         title: 'Current Focus',
-        description: 'Developing G.A.B.O.R. — a modular, offline-first AI assistant framework that integrates with personal data, notes, and scheduling tools. A conceptual project exploring intelligent automation and system integration.',
+        description: 'Building TimeFlow — a native macOS time tracking app with intelligent activity analysis, and developing a comprehensive Service Management System for SMEs with Django and PostgreSQL.',
       },
       location: 'Based in Hungary 🇭🇺',
       highlights: {
@@ -240,7 +240,7 @@ export const translations: Record<Language, Translations> = {
       description2: 'Munkám kiterjed a webfejlesztésre, backend rendszerekre (Django) és gyakorlati automatizálásra. Szenvedélyem használható, intelligens rendszerek létrehozása, amelyek valós problémákat oldanak meg — legyen szó service management platformról, útvonal-optimalizálásról vagy moduláris AI keretrendszerek tervezéséről.',
       currentFocus: {
         title: 'Jelenlegi fókusz',
-        description: 'A G.A.B.O.R. fejlesztése — egy moduláris, offline-first AI asszisztens keretrendszer, amely integrálódik a személyes adatokkal, jegyzetekkel és ütemezési eszközökkel. Egy koncepcionális projekt, amely az intelligens automatizálást és a rendszerintegrációt vizsgálja.',
+        description: 'A TimeFlow fejlesztése — egy natív macOS időkövetési alkalmazás intelligens tevékenységelemzéssel, valamint egy átfogó Service Management System építése KKV-k részére Django és PostgreSQL használatával.',
       },
       location: 'Magyarország, Eger 🇭🇺',
       highlights: {
