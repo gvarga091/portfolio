@@ -29,26 +29,30 @@ Lásd: docs/EMAIL_SETUP.md
 ```
 Fájl: index.html <head> részbe
 ```
-- [ ] Title tag hozzáadva
-- [ ] Description meta hozzáadva
-- [ ] OG (Open Graph) tagek hozzáadva
-- [ ] Twitter Card tagek hozzáadva
+- [x] Title tag hozzáadva
+- [x] Description meta hozzáadva
+- [x] OG (Open Graph) tagek hozzáadva
+- [x] Twitter Card tagek hozzáadva
+- [x] Domain URL-ek frissítve (gvarga091.com)
+- [x] Facebook/LinkedIn preview tesztelve
 
 ### Favicon
-- [ ] Favicon generálva (realfavicongenerator.net)
-- [ ] Fájlok public/ mappába másolva
-- [ ] Link tagek index.html-ben
+- [x] Favicon generálva (favicon.svg)
+- [x] Fájlok public/ mappába másolva
+- [x] Link tagek index.html-ben
 
 ### First Deploy
 ```
 Lásd: docs/DEPLOYMENT.md
 ```
-- [ ] GitHub repo létrehozva
-- [ ] Kód push-olva GitHub-ra
-- [ ] Vercel account
-- [ ] Projekt importálva Vercel-be
-- [ ] Deploy sikeres
-- [ ] Production URL tesztelve
+- [x] GitHub repo létrehozva
+- [x] Kód push-olva GitHub-ra
+- [x] Vercel account
+- [x] Projekt importálva Vercel-be
+- [x] Deploy sikeres
+- [x] Production URL tesztelve (https://gvarga091.com)
+- [x] OG meta tagek fix (yourdomain.com → gvarga091.com)
+- [x] Facebook/Messenger preview működik
 
 **Idő:** ~1-2 óra  
 **Eredmény:** Működő, deployolt portfolio! 🚀
@@ -233,21 +237,21 @@ Ha valami nem megy:
 **Összesítés:**
 
 ```
-Kritikus:        [x] 2/5 kész (Contact adatok ✅, Form backend ✅)
+Kritikus:        [x] 5/5 kész (Contact ✅, Form ✅, SEO ✅, Favicon ✅, Deploy ✅)
 Fontos:          [x] 1/4 kész (i18n Magyar nyelv ✅)
 Opcionális:      [ ] 0/5 kész
 Post-Launch:     [ ] 0/3 kész
 
-Teljes:          [x] 3/17 kész (~18%)
+Teljes:          [x] 6/17 kész (~35%)
 ```
 
-**Frissítve: 2025-11-08 11:30**
+**Frissítve: 2025-11-09 (Deploy successful + OG fix)**
 
 ---
 
 ## 🎯 Milestone-ok
 
-- [ ] **MVP (Minimum Viable Product):** Kritikus feladatok kész → DEPLOYED ✅
+- [x] **MVP (Minimum Viable Product):** Kritikus feladatok kész → DEPLOYED ✅ (https://gvarga091.com)
 - [x] **Contact & Form Backend:** Működő kapcsolatfelvétel ✅
 - [x] **i18n Support:** Kétnyelvű (HU/EN) oldal ✅
 - [ ] **V1.0:** Fontos feladatok kész → Kétnyelvű, optimalizált

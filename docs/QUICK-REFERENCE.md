@@ -1,12 +1,12 @@
 # 🎯 Portfolio Project - Quick Reference
 
-**Utolsó frissítés:** 2025-11-08 11:35
+**Utolsó frissítés:** 2025-11-09 12:00 (Deploy + OG fix)
 
 ---
 
 ## 📊 Jelenlegi állapot
 
-### ✅ KÉSZ (3/8 kritikus + fontos feladat)
+### ✅ KÉSZ (6/9 kritikus + fontos feladat)
 
 1. ✅ **Contact adatok** (2025-11-07)
    - Email: gvarga091@gmail.com
@@ -25,20 +25,40 @@
    - HTML lang attribútum auto-update
    - Mobil menü támogatás
 
-### ⏳ KÖVETKEZŐ LÉPÉSEK
+4. ✅ **SEO Meta Tags** (2025-11-09)
+   - Title, description, keywords
+   - Open Graph tags (Facebook/LinkedIn)
+   - Twitter Card tags
+   - Domain URL-ek: gvarga091.com
+   - OG image: og-image.png
 
-4. **SEO Meta Tags** (következő session)
-   - Fájl: `index.html`
-   - Dokumentáció: `docs/04-seo-meta.md`
+5. ✅ **Favicon** (2025-11-09)
+   - favicon.svg a public/ mappában
+   - Link tag az index.html-ben
+
+6. ✅ **First Deploy** (2025-11-09)
+   - Platform: Vercel
+   - Domain: https://gvarga091.com
+   - Auto-deploy GitHub push-ra
+   - Facebook/Messenger preview működik
+
+### ⏳ KÖVETKEZŐ LÉPÉSEK (Fontos feladatok)
+
+7. **Projekt képek**
+   - Screenshots TimeFlow-ról és Service Management App-ról
+   - Képek optimalizálása
+   - public/projects/ mappa
    - Idő: ~30 perc
 
-5. **Favicon generálás**
-   - Tool: realfavicongenerator.net
-   - Idő: ~10 perc
+8. **Analytics beállítás**
+   - Google Analytics vagy Vercel Analytics
+   - Tracking implementáció
+   - Idő: ~20 perc
 
-6. **First Deploy**
-   - Platform: Vercel
-   - Dokumentáció: `docs/06-deployment.md`
+9. **README frissítés**
+   - Projekt leírás
+   - Tech stack
+   - Setup instructions
    - Idő: ~30 perc
 
 ---
@@ -60,11 +80,17 @@ src/
   │   └── Contact.tsx               # ✏️ Form + i18n frissítve
   └── App.tsx                       # ✏️ LanguageProvider wrapper
 
+public/
+  ├── favicon.svg                   # ✅ Favicon
+  ├── og-image.png                  # ✅ OG image (1200x630)
+  └── profile-photo.jpg             # ✅ Hero profilkép
+
 docs/
   ├── 03-i18n-magyar.md             # ✅ KÉSZ
-  ├── 04-seo-meta.md                # ⏳ KÖVETKEZŐ
-  ├── SESSION-2025-11-08-i18n.md    # 🆕 Session summary
-  ├── CHECKLIST.md                  # ✏️ Frissítve (18% kész)
+  ├── 04-seo-meta.md                # ✅ KÉSZ
+  ├── 06-deployment.md              # ✅ KÉSZ
+  ├── SESSION-2025-11-09-deploy.md  # 🆕 Deploy session
+  ├── CHECKLIST.md                  # ✏️ Frissítve (35% kész)
   └── TODO.md                       # ✏️ Frissítve
 ```
 
@@ -78,13 +104,14 @@ docs/
 - Tailwind CSS
 - Framer Motion
 
-**Új hozzáadva:**
+**Features:**
 - React Context API (i18n)
 - LocalStorage API (nyelv mentés)
 - Lucide React (Globe icon)
 
 **Services:**
 - Formspree (form backend) ✅
+- Vercel (hosting & deploy) ✅
 
 ---
 
@@ -105,28 +132,7 @@ npm run type-check
 ```
 
 **Dev URL:** http://localhost:3000
-
----
-
-## 📋 Következő session checklist
-
-**Készülj fel ezekkel:**
-
-1. **SEO meta tagek implementálása**
-   - Dokumentáció olvasás: `docs/04-seo-meta.md`
-   - OG image készítése (1200x630px)
-   - Favicon generálás
-
-2. **Deploy előkészítése**
-   - GitHub repo ellenőrzése
-   - Vercel account
-
-3. **Git commit (eddigi munka)**
-   ```bash
-   git add .
-   git commit -m "feat: Implement i18n (HU/EN language support)"
-   git push origin main
-   ```
+**Production URL:** https://gvarga091.com ✅
 
 ---
 
@@ -136,28 +142,37 @@ npm run type-check
 Kritikus feladatok:
 [x] Contact adatok ✅
 [x] Form backend ✅
-[ ] SEO meta tags ⏳ KÖVETKEZŐ
-[ ] Favicon
-[ ] First Deploy
+[x] SEO meta tags ✅
+[x] Favicon ✅
+[x] First Deploy ✅
 
-Progress: 2/5 (40%)
+Progress: 5/5 (100%) ✅ MVP KÉSZ!
 ```
 
 ```
 Fontos feladatok:
 [x] i18n Magyar nyelv ✅
-[ ] Projekt képek
+[ ] Projekt képek ⏳ KÖVETKEZŐ
 [ ] Analytics
 [ ] README frissítés
 
 Progress: 1/4 (25%)
 ```
 
-**Teljes progress:** 3/17 (~18%)
+**Teljes progress:** 6/17 (~35%)
 
 ---
 
 ## 💡 Fontos megjegyzések
+
+**Deploy + OG Meta Fix (2025-11-09):**
+- **Probléma:** Facebook/Messenger preview bedpage.com spam site-ot mutatott
+- **Ok:** index.html-ben placeholder URL-ek (yourdomain.com)
+- **Megoldás:** 
+  - og:url és twitter:url frissítve gvarga091.com-ra
+  - og:image és twitter:image: og-image.jpg → og-image.png
+  - Facebook cache törölve (developers.facebook.com/tools/debug/)
+- **Eredmény:** Preview működik ✅
 
 **i18n implementáció (2025-11-08):**
 - 13 fájl érintett (3 új, 10 frissített)
@@ -195,37 +210,39 @@ Progress: 1/4 (25%)
 - `docs/CHECKLIST.md` - Gyors checklist
 - `docs/TODO.md` - Részletes TODO lista
 - `docs/I18N_SETUP.md` - i18n implementáció guide
-- `docs/04-seo-meta.md` - Következő lépés
+- `docs/05-project-images.md` - Következő lépés
 
 **External:**
+- Production site: https://gvarga091.com
 - Formspree dashboard: https://formspree.io/
-- Favicon generator: https://realfavicongenerator.net/
-- Vercel: https://vercel.com/
+- Vercel dashboard: https://vercel.com/
+- Facebook debug tool: https://developers.facebook.com/tools/debug/
 
 ---
 
 ## 🚀 Következő session fókusz
 
-**Téma:** SEO Optimalizáció + Favicon + Deploy  
+**Téma:** Projekt képek + Analytics + Polish  
 **Becsült idő:** 1-1.5 óra  
-**Cél:** Működő, deployolt portfolio URL! 🎉
+**Cél:** V1.0 - Professzionális, teljes portfolio! 🎉
 
 **Lépések:**
-1. SEO meta tagek (20 perc)
-2. OG image készítése (10 perc)
-3. Favicon generálás (10 perc)
-4. README frissítés (15 perc)
-5. Git push + Vercel deploy (30 perc)
+1. Projekt screenshots készítése (20 perc)
+2. Képek optimalizálása és feltöltés (15 perc)
+3. Analytics beállítás (20 perc)
+4. README frissítés (20 perc)
+5. Final testing + polish (15 perc)
 
 ---
 
-**Jelenlegi státusz:** 🟢 STABIL  
+**Jelenlegi státusz:** 🟢 DEPLOYED & LIVE!  
+**Production URL:** https://gvarga091.com ✅  
 **Dev server:** http://localhost:3000  
-**i18n:** ✅ Működik (teszt: 2025-11-08)
+**i18n:** ✅ Működik (EN ↔ HU)
 
-**Utolsó munka:** i18n implementáció (Magyar nyelv) ✅  
-**Következő lépés:** SEO meta tags (`docs/04-seo-meta.md`)
+**Utolsó munka:** Deploy + OG meta fix ✅  
+**Következő lépés:** Projekt képek (`docs/05-project-images.md`)
 
 ---
 
-🎉 **Jó munkát végzel, Gery! Folytatás új chatben!** 🚀
+🎉 **MVP KÉSZ! Portfolio élőben! Folytatás következő session-ben!** 🚀
